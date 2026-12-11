@@ -21,4 +21,6 @@ Hurray controller side code doneee!! and now I will be moving to VS code for web
 <img width="152" height="58" alt="Screenshot 2026-12-11 092418" src="https://github.com/user-attachments/assets/23517b8c-8765-4caf-8535-74a14c60454a" />
 
 Going for <img width="268" height="87" alt="image" src="https://github.com/user-attachments/assets/602640ce-8eec-46bd-9757-58dfca72db1b" />
+Still working with index.html <img width="494" height="488" alt="image" src="https://github.com/user-attachments/assets/58874f89-dbb6-4b5f-9eda-95e48cfb3ea5" />
+I think it will take some time.
 
