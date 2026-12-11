@@ -11,3 +11,14 @@ Damn I did whole 1 hr work ad Its gone because I used wrong api I used waka's ap
 <img width="959" height="507" alt="Screenshot 2026-12-11 091625" src="https://github.com/user-attachments/assets/c512f482-d732-4bff-8e1b-7c6d92644f61" />
 
 and  I am working with cotroler side code yet and I am stuck at the setup for sending button data info but still trying ad it might be done in some time
+
+<img width="959" height="512" alt="Screenshot 2026-12-11 092241" src="https://github.com/user-attachments/assets/e961afc0-9966-4bf9-9897-abe95d6483c5" />
+<img width="959" height="508" alt="Screenshot 2026-12-11 092310" src="https://github.com/user-attachments/assets/b06d925a-a950-4337-b385-24c917f2c28c" />
+<img width="956" height="503" alt="Screenshot 2026-12-11 092351" src="https://github.com/user-attachments/assets/125287aa-9b19-4a30-83db-fe0edabab23c" />
+
+
+Hurray controller side code doneee!! and now I will be moving to VS code for web 2d block game so firstly I will be writing index.html i know a little for it.
+<img width="152" height="58" alt="Screenshot 2026-12-11 092418" src="https://github.com/user-attachments/assets/23517b8c-8765-4caf-8535-74a14c60454a" />
+
+Going for <img width="268" height="87" alt="image" src="https://github.com/user-attachments/assets/602640ce-8eec-46bd-9757-58dfca72db1b" />
+
