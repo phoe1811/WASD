@@ -25,4 +25,15 @@ Still working with index.html <img width="494" height="488" alt="image" src="htt
 I think it will take some time.
 <img width="923" height="395" alt="image" src="https://github.com/user-attachments/assets/fdf341fe-3810-48a4-8449-46993b67c4a4" />
 I am here right now.
+All done guys its done damn all index.html , style.css , game.js 
+ad the game is also working after doing some wiring debugs 
 
+<img width="906" height="494" alt="Screenshot 2026-12-12 114213" src="https://github.com/user-attachments/assets/156be90a-32c6-4574-9f4a-503e3cff12ad" />
+from this to this
+<img width="915" height="500" alt="Screenshot 2026-12-12 150110" src="https://github.com/user-attachments/assets/ad8a7088-b549-4536-b0b5-7be160f09bae" />
+
+<img width="916" height="503" alt="Screenshot 2026-12-12 150052" src="https://github.com/user-
+attachments/assets/22813290-38c1-4044-b22a-8976d110351d" />
+
+
+DAMNNN!!!!!!!!
