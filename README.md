@@ -63,3 +63,5 @@ I built WASD and wrote the main game rules, board logic, and ESP32 controller se
 • Block shapes (shapes): Used AI to write out the 20 [dx, dy] coordinate lists to avoid typos—each pair just shifts from (cursorX, cursorY).
 • Board checks (canPut(), shapeHas(), clearLines()): Cleaned these up with feedback to keep the math checks (edges, overlapping blocks, and clearing full rows or columns) separate from drawing the screen.
 
+I used this because I am really new to  software like I am beginner so I did this but for next time I will try to not do this or limit it more.
+**THANKS**
