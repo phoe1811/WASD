@@ -34,6 +34,7 @@ from this to this
 
 <img width="916" height="503" alt="Screenshot 2026-12-12 150052" src="https://github.com/user-
 attachments/assets/22813290-38c1-4044-b22a-8976d110351d" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-12 at 3 19 17 PM" src="https://github.com/user-attachments/assets/66b7b12a-e862-4500-9637-2b55d50e9505" />
 
 
 DAMNNN!!!!!!!!
