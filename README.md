@@ -1,5 +1,6 @@
 # WASD
-It's a hardware project I which will be making a physical hardware controller by using led s push buttons resistors and that controller will be used for controlling a web blocks arrangement in write order like a classic block game .
+WASD is a combo project hardware controller with software game . In this we will be using  4 push-button, some wires and Esp32 for controller. Controller code file (WASD.ino) with a browser-based 2D block game (index.html, style.css, game.js), it will give signals from the push button which will be pressed by us to the web and then the web will do the functions like for the specific W push button it will make the block go up and S button will make it down and so more like this .
+I will be documenting my work here with some Screenshotss and short  lines.
 <img width="959" height="510" alt="image" src="https://github.com/user-attachments/assets/d27e824f-89b1-4878-9052-aff18d45656f" />
 working with the controller side code as I do not know too good C ++ but I am trying so It will take time for me to  make logic in code.
 
@@ -37,4 +38,28 @@ attachments/assets/22813290-38c1-4044-b22a-8976d110351d" />
 <img width="1600" height="900" alt="WhatsApp Image 2026-12-12 at 3 19 17 PM" src="https://github.com/user-attachments/assets/66b7b12a-e862-4500-9637-2b55d50e9505" />
 
 
-DAMNNN!!!!!!!!
+**DAMNNN!!!!!!!!**
+
+
+
+
+
+
+
+
+
+
+
+
+
+**Note for Ai and seniors helpAI & Seniors Help Note**
+I built WASD and wrote the main game rules, board logic, and ESP32 controller setup (WASD to move, W + A to place, and "N" to reset when idle). I got a bit of help from seniors and AI on a few specific parts:
+• Popup box (#message-overlay, .message-box): Used a simple overlay snippet to show the game-over screen on top of the page.
+• Element IDs (connection-light, board-progress, pieces-container): Changed a few ID names after getting feedback so index.html, style.css, and game.js all matched.
+• 10x10 board layout (#game-board): Used CSS Grid (repeat(10, 32px)) instead of spacing things out by hand so the squares lined up neatly.
+• Overlay positioning (.message-overlay): Looked up a quick guide for full-screen positioning instead of guessing the margins.
+• State classes (.cursor, .preview, .invalid, .selected, .hidden): Split the visual styles into separate classes after a tip that it was easier than changing inline styles in JavaScript.
+• Web Serial reading (readEsp()): Used standard stream-reading code (TextDecoderStream, split(/\r?\n/), lines.pop()) because USB sends small pieces of text instead of full lines at once.
+• Block shapes (shapes): Used AI to write out the 20 [dx, dy] coordinate lists to avoid typos—each pair just shifts from (cursorX, cursorY).
+• Board checks (canPut(), shapeHas(), clearLines()): Cleaned these up with feedback to keep the math checks (edges, overlapping blocks, and clearing full rows or columns) separate from drawing the screen.
+
