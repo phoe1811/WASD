@@ -1,0 +1,76 @@
+<html>
+<head>
+<title>phoenix game</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body {
+  background-color: black;
+  color: white;
+  font-family: Arial;
+}
+button {
+  background-color: orange;
+  color: black;
+  padding: 6px;
+}
+</style>
+</head>
+<body>
+
+<h1 style="color: yellow;">Phoenix Block Game</h1>
+<p>block puzzle made by me</p>
+
+<button id="sound-button">sound on</button>
+<button id="new-game">restart</button>
+
+<br><br>
+
+<div style="background-color: #222; padding: 5px;">
+my score: <span id="score">0</span><br>
+high score: <span id="best-score">0</span>
+</div>
+
+<br>
+
+<span id="connection-light"></span>
+esp32 status: <span id="connection-status">not connect</span>
+<button id="connect-controller">connect esp32</button>
+
+<br><br>
+
+<center>
+<p style="font-size: 20px;">game box</p>
+<div id="game-board" style="border: 2px solid white;"></div>
+<br>
+<span id="game-status">select block first</span><br>
+blocks: <span id="board-progress">0 / 100</span>
+</center>
+
+<br>
+
+<p><b>blocks</b> (<span id="pieces-left">3</span>)</p>
+<div id="pieces-container" style="border: 1px dashed yellow; padding: 5px;"></div>
+
+<br>
+
+<div style="border: 2px solid blue; padding: 6px;">
+rules:<br>
+press w a s d for move<br>
+press w and a for put block<br>
+first click block then move<br>
+full line will remove
+</div>
+
+<div id="message-overlay" class="message-overlay hidden">
+<div class="message-box" style="background-color: #111; border: 2px solid red; padding: 10px;">
+<h2 id="message-title" style="color: red;">game over</h2>
+<p id="message-text">no space left</p>
+score is <span id="final-score">0</span>
+<br><br>
+<button id="play-again">play again</button>
+</div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
