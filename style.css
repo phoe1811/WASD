@@ -1,84 +1,135 @@
-/* board */
+/* main game grid */
 #game-board {
   display: grid;
   grid-template-columns: repeat(10, 32px);
-  gap: 2px;
-  background: #111;
+  grid-gap: 2px;
+  background-color: #141414;
   padding: 4px;
-  width: fit-content;
+  display: inline-grid;
 }
 
 .board-cell {
   width: 32px;
   height: 32px;
   padding: 0;
-  background: #000;
-  border: 1px solid #262626;
+  background-color: #050505;
+  border: 1px solid #2b2b2b;
+  cursor: pointer;
 }
 
 .board-cell.cursor {
-  outline: 2px solid #fff200;
-  z-index: 1;
+  outline: 2px solid yellow;
+  position: relative;
+  z-index: 2;
 }
 
 .board-cell.preview {
-  opacity: 0.55;
+  opacity: 0.5;
 }
 
 .board-cell.invalid {
-  background: #6b1111;
-  border-color: #ff4d4d;
+  background-color: #701818;
+  border-color: red;
 }
 
-/* colors */
-.block-yellow { background: #ffd400; }
-.block-red { background: #ff3b5c; }
-.block-blue { background: #2b8cff; }
-.block-green { background: #28d160; }
-.block-purple { background: #a855f7; }
-.block-orange { background: #ff8a1e; }
-.block-pink { background: #ff5ca8; }
-
-.board-cell[class*="block-"] {
-  border-color: #ffffff59;
+/* piece colors */
+.block-yellow {
+  background-color: gold;
+  border-color: white;
 }
 
-/* pieces */
+.block-red {
+  background-color: crimson;
+  border-color: white;
+}
+
+.block-blue {
+  background-color: dodgerblue;
+  border-color: white;
+}
+
+.block-green {
+  background-color: limegreen;
+  border-color: white;
+}
+
+.block-purple {
+  background-color: mediumorchid;
+  border-color: white;
+}
+
+.block-orange {
+  background-color: darkorange;
+  border-color: white;
+}
+
+.block-pink {
+  background-color: hotpink;
+  border-color: white;
+}
+
+/* esp32 status dot */
+#connection-light {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: red;
+  margin-right: 4px;
+}
+
+#connection-light.connected {
+  background-color: limegreen;
+}
+
+/* bottom tray for the 3 blocks */
 #pieces-container {
   display: flex;
-  gap: 8px;
   flex-wrap: wrap;
 }
 
 .piece-card {
-  background: #222;
+  background-color: #222;
   border: 2px solid gray;
   padding: 6px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  cursor: pointer;
 }
 
 .piece-card.selected {
-  border-color: #fff200;
+  border-color: yellow;
+}
+
+.piece-card:disabled {
+  opacity: 0.3;
+  cursor: default;
 }
 
 .piece-grid {
   display: grid;
-  gap: 2px;
+  grid-gap: 2px;
 }
 
 .piece-block,
 .piece-empty {
   width: 19px;
   height: 19px;
+  display: block;
 }
 
-/* popup */
+/* game over box */
 .message-overlay {
   position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.8);
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.8);
   display: flex;
   justify-content: center;
   align-items: center;
+  z-index: 10;
 }
 
 .message-overlay.hidden {
