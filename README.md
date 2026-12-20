@@ -1,5 +1,5 @@
 # WASD
-![Uploading image.png…]()
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/0dee311c-3cbd-4882-a462-260a175bfbc3" />
 
 WASD is a combo project hardware controller with software game . In this we will be using  4 push-button, some wires and Esp32 for controller. Controller code file (WASD.ino) with a browser-based 2D block game (index.html, style.css, game.js), it will give signals from the push button which will be pressed by us to the web and then the web will do the functions like for the specific W push button it will make the block go up and S button will make it down and so more like this .
 
